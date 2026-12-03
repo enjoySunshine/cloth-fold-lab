@@ -1,0 +1,17 @@
+{
+  "name": "cloth-fold-lab",
+  "version": "1.0.0",
+  "description": "Split a crossed lamp cloth into separate pieces",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/area": "7.5.1",
+    "@turf/boolean-point-in-polygon": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "rbush": "3.0.1"
+  }
+}
